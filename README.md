@@ -1,9 +1,9 @@
-<!-- built at 12/7/2026, 11:00:10 AM -->
+<!-- built at 12/8/2026, 12:25:59 AM -->
 <h1 align="center">
 🎉 Jamyth Present 🎉
 </h1>
 <p align="center">
-    <a href="https://github.com/Jamyth/expo-go-game">
+    <a href="https://github.com/Jamyth/iamyth-chakra-admin">
         <img width="1000" height="300" src="./readme.svg" />
     </a>
 </p>
