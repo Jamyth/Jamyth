@@ -1,9 +1,9 @@
-<!-- built at 12/30/2026, 12:06:15 AM -->
+<!-- built at 12/30/2026, 7:38:12 AM -->
 <h1 align="center">
 🎉 Jamyth Present 🎉
 </h1>
 <p align="center">
-    <a href="https://github.com/Jamyth/TauriScreenSaver">
+    <a href="https://github.com/Jamyth/Jamyth">
         <img width="1000" height="300" src="./readme.svg" />
     </a>
 </p>
